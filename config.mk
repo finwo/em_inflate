@@ -1,1 +1,1 @@
-SRC+=__DIRNAME/src/em_inflate.c
+SRC+={{module.dirname}}/src/em_inflate.c
